@@ -14,7 +14,7 @@ const Footer: React.FC<FooterProps> = ({ content }) => {
           
           {/* Brand & Address */}
           <div>
-             <h4 className="text-2xl font-bold mb-4">EFG Groß-Gerau</h4>
+             <h4 className="text-2xl font-bold mb-4">Ev. Freikirche Groß-Gerau</h4>
              <address className="not-italic text-gray-300 font-serif leading-loose">
                Walther-Rathenau-Straße 14<br />
                64521 Groß-Gerau<br />
@@ -25,7 +25,7 @@ const Footer: React.FC<FooterProps> = ({ content }) => {
           {/* Contact */}
           <div>
             <h4 className="text-lg font-bold mb-4 text-gold">{content.contact}</h4>
-            <a href="mailto:info@efg-gross-gerau.de" className="flex items-center text-gray-300 hover:text-white transition-colors mb-4">
+            <a href="mailto:simon-eisenhut@web.de" className="flex items-center text-gray-300 hover:text-white transition-colors mb-4">
               <Mail className="w-5 h-5 mr-2" />
               info@efg-gross-gerau.de
             </a>

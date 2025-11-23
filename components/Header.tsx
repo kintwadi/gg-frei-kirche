@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, Globe } from 'lucide-react';
 import { Language, Content } from '../types';
+import Logo from './Logo';
 
 interface HeaderProps {
   lang: Language;
@@ -26,6 +27,13 @@ const Header: React.FC<HeaderProps> = ({ lang, setLang, content }) => {
     
     // Remove the '#' from the href to get the id
     const targetId = href.replace('#', '');
+
+    // Special case for home/top to ensure we go to 0 without offset
+    if (targetId === 'home') {
+       window.scrollTo({ top: 0, behavior: 'smooth' });
+       return;
+    }
+    
     const element = document.getElementById(targetId);
     
     if (element) {
@@ -38,8 +46,6 @@ const Header: React.FC<HeaderProps> = ({ lang, setLang, content }) => {
         top: offsetPosition,
         behavior: "smooth"
       });
-    } else if (href === '#home' || href === '#') {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
   };
 
@@ -60,14 +66,18 @@ const Header: React.FC<HeaderProps> = ({ lang, setLang, content }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-12">
           
-          {/* Logo Placeholder */}
+          {/* Logo Section */}
           <div className="flex-shrink-0 flex items-center">
             <a 
               href="#home" 
               onClick={(e) => scrollToSection(e, '#home')}
-              className="text-cream font-sans font-bold text-xl tracking-wider uppercase border-2 border-gold px-2 py-1 cursor-pointer"
+              className="flex items-center group cursor-pointer"
             >
-              EFG <span className="text-gold">Groß-Gerau</span>
+              <Logo className="h-10 w-10 mr-3 transition-transform group-hover:scale-105" />
+              
+              <span className="text-cream font-sans font-bold text-sm md:text-xl tracking-wider uppercase whitespace-nowrap">
+                Ev. Freikirche <span className="text-gold">Groß-Gerau</span>
+              </span>
             </a>
           </div>
 
@@ -123,7 +133,7 @@ const Header: React.FC<HeaderProps> = ({ lang, setLang, content }) => {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden bg-navy border-t border-gray-700 absolute w-full">
+        <div className="md:hidden bg-navy border-t border-gray-700 absolute w-full shadow-xl">
           <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
             {navLinks.map((link) => (
               <a
