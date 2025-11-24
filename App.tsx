@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import { Language } from './types';
 import { CONTENT } from './constants';
@@ -10,10 +11,11 @@ import Sermons from './components/Sermons';
 import GetInvolved from './components/GetInvolved';
 import Footer from './components/Footer';
 import History from './components/History';
+import LegalPage from './components/LegalPage';
 
 const App: React.FC = () => {
   const [lang, setLang] = useState<Language>('DE'); // Default to German for local relevance
-  const [view, setView] = useState<'home' | 'history'>('home');
+  const [view, setView] = useState<'home' | 'history' | 'imprint' | 'privacy'>('home');
 
   const content = CONTENT[lang];
 
@@ -22,6 +24,26 @@ const App: React.FC = () => {
     return (
       <History 
         content={content.history} 
+        onBack={() => setView('home')} 
+      />
+    );
+  }
+
+  // If in imprint view, render LegalPage
+  if (view === 'imprint') {
+    return (
+      <LegalPage 
+        content={content.imprintPage} 
+        onBack={() => setView('home')} 
+      />
+    );
+  }
+
+  // If in privacy view, render LegalPage
+  if (view === 'privacy') {
+    return (
+      <LegalPage 
+        content={content.privacyPage} 
         onBack={() => setView('home')} 
       />
     );
@@ -48,7 +70,11 @@ const App: React.FC = () => {
         <GetInvolved content={content.involved} />
       </main>
 
-      <Footer content={content.footer} />
+      <Footer 
+        content={content.footer} 
+        onImprintClick={() => setView('imprint')}
+        onPrivacyClick={() => setView('privacy')}
+      />
     </div>
   );
 };

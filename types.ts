@@ -1,3 +1,4 @@
+
 export type Language = 'DE' | 'EN';
 
 export interface NavItem {
@@ -20,6 +21,12 @@ export interface HistoryContent {
   timeline: TimelineEvent[];
   mediaTitle: string;
   videos: { title: string; thumbnail: string }[];
+}
+
+export interface LegalPageContent {
+  title: string;
+  backButton: string;
+  sections: { heading?: string; text: string }[];
 }
 
 export interface Group {
@@ -84,11 +91,13 @@ export interface Content {
     modalTitle: string;
     modalDesc: string;
     eventsTitle: string;
-    events: { date: string; name: string }[];
+    events: { day: string; month: string; year: string; name: string }[];
   };
   footer: {
     imprint: string;
     privacy: string;
     contact: string;
   };
+  imprintPage: LegalPageContent;
+  privacyPage: LegalPageContent;
 }

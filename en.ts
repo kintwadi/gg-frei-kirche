@@ -1,3 +1,4 @@
+
 import { Content } from './types';
 
 export const en: Content = {
@@ -17,7 +18,7 @@ export const en: Content = {
   sunday: {
     title: "This Sunday",
     time: "10:00 AM - 11:30 AM",
-    address: "Walther-Rathenau-Straße 14, 64521 Groß-Gerau",
+    address: "Schützenstraße 29, 64521 Groß-Gerau",
     whatToExpectTitle: "What to Expect",
     expectations: [
       "Inspiring  Music",
@@ -59,7 +60,7 @@ export const en: Content = {
     timelineTitle: "Milestones",
     timeline: [
       {
-        year: "2025",
+        year: "2015",
         title: "The Beginning",
         description: "A small group of believers began meeting in living rooms around Groß-Gerau, united by a desire to study the Bible and support one another.",
         image: "https://picsum.photos/400/300?grayscale&random=1"
@@ -142,14 +143,62 @@ export const en: Content = {
     modalDesc: "Scan this QR code to join the WhatsApp group or contact the leader directly.",
     eventsTitle: "Upcoming Events",
     events: [
-      { date: "Oct 12", name: "Community Hike in Odenwald" },
-      { date: "Oct 25", name: "International Potluck Dinner" },
-      { date: "Nov 02", name: "Men's Breakfast" }
+      { day: "12", month: "Oct", year: "2025", name: "Community Hike in Odenwald" },
+      { day: "25", month: "Oct", year: "2025", name: "International Potluck Dinner" },
+      { day: "02", month: "Nov", year: "2025", name: "Men's Breakfast" }
     ]
   },
   footer: {
     imprint: "Imprint (Impressum)",
     privacy: "Data Privacy (Datenschutz)",
     contact: "Contact Us"
+  },
+  imprintPage: {
+    title: "Imprint",
+    backButton: "← Back",
+    sections: [
+      {
+        heading: "According to § 5 TMG",
+        text: "Ev. Freikirche Groß-Gerau\nWalther-Rathenau-Straße 14\n64521 Groß-Gerau\nGermany"
+      },
+      {
+        heading: "Represented by",
+        text: "The Leadership Team (Gemeindeleitung)"
+      },
+      {
+        heading: "Contact",
+        text: "Phone: +49 (0) 6152 123456\nEmail: info@efg-gross-gerau.de"
+      },
+      {
+        heading: "Responsible for Content according to § 55 Abs. 2 RStV",
+        text: "Schützenstraße 29, 64521 Groß-Gerau"
+      },
+      {
+        heading: "Dispute Resolution",
+        text: "We are not willing or obliged to participate in dispute resolution proceedings before a consumer arbitration board."
+      }
+    ]
+  },
+  privacyPage: {
+    title: "Data Privacy Policy",
+    backButton: "← Back",
+    sections: [
+      {
+        heading: "1. Data Protection at a Glance",
+        text: "General information: The following notes provide a simple overview of what happens to your personal data when you visit our website. Personal data is all data with which you can be personally identified."
+      },
+      {
+        heading: "2. Hosting and Content Delivery Networks (CDN)",
+        text: "We host our website with an external provider. Personal data collected on this website is stored on the host's servers."
+      },
+      {
+        heading: "3. General Notes and Mandatory Information",
+        text: "The operators of these pages take the protection of your personal data very seriously. We treat your personal data confidentially and in accordance with the statutory data protection regulations and this data protection declaration."
+      },
+      {
+        heading: "Note on Responsible Body",
+        text: "The responsible body for data processing on this website is:\nEv. Freikirche Groß-Gerau\nWalther-Rathenau-Straße 14\n64521 Groß-Gerau"
+      }
+    ]
   }
 };

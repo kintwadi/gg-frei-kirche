@@ -1,3 +1,4 @@
+
 import { Content } from './types';
 
 export const de: Content = {
@@ -17,7 +18,7 @@ export const de: Content = {
   sunday: {
     title: "Am Sonntag",
     time: "10:00 Uhr - 11:30 Uhr",
-    address: "Walther-Rathenau-Straße 14, 64521 Groß-Gerau",
+    address: "Schützenstraße 29, 64521 Groß-Gerau",
     whatToExpectTitle: "Was dich erwartet",
     expectations: [
       "Inspirierende Musik",
@@ -140,14 +141,62 @@ export const de: Content = {
     modalDesc: "Scanne diesen QR-Code, um der WhatsApp-Gruppe beizutreten oder kontaktiere den Leiter direkt.",
     eventsTitle: "Kommende Events",
     events: [
-      { date: "12. Okt", name: "Gemeindewanderung Odenwald" },
-      { date: "25. Okt", name: "Internationales Potluck Dinner" },
-      { date: "02. Nov", name: "Männerfrühstück" }
+      { day: "12", month: "Okt", year: "2025", name: "Gemeindewanderung Odenwald" },
+      { day: "25", month: "Okt", year: "2025", name: "Internationales Potluck Dinner" },
+      { day: "02", month: "Nov", year: "2025", name: "Männerfrühstück" }
     ]
   },
   footer: {
     imprint: "Impressum",
     privacy: "Datenschutz",
     contact: "Kontakt"
+  },
+  imprintPage: {
+    title: "Impressum",
+    backButton: "← Zurück",
+    sections: [
+      {
+        heading: "Angaben gemäß § 5 TMG",
+        text: "Ev. Freikirche Groß-Gerau\nWalther-Rathenau-Straße 14\n64521 Groß-Gerau"
+      },
+      {
+        heading: "Vertreten durch",
+        text: "Die Gemeindeleitung"
+      },
+      {
+        heading: "Kontakt",
+        text: "Telefon: +49 (0) 6152 123456\nE-Mail: info@efg-gross-gerau.de"
+      },
+      {
+        heading: "Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV",
+        text: "Schützenstraße 29, 64521 Groß-Gerau"
+      },
+      {
+        heading: "Streitschlichtung",
+        text: "Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen."
+      }
+    ]
+  },
+  privacyPage: {
+    title: "Datenschutzerklärung",
+    backButton: "← Zurück",
+    sections: [
+      {
+        heading: "1. Datenschutz auf einen Blick",
+        text: "Allgemeine Hinweise: Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene Daten sind alle Daten, mit denen Sie persönlich identifiziert werden können."
+      },
+      {
+        heading: "2. Hosting und Content Delivery Networks (CDN)",
+        text: "Wir hosten unsere Website bei einem externen Dienstleister. Die personenbezogenen Daten, die auf dieser Website erfasst werden, werden auf den Servern des Hosters gespeichert."
+      },
+      {
+        heading: "3. Allgemeine Hinweise und Pflichtinformationen",
+        text: "Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Datenschutzvorschriften sowie dieser Datenschutzerklärung."
+      },
+      {
+        heading: "Hinweis zur verantwortlichen Stelle",
+        text: "Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:\nEv. Freikirche Groß-Gerau\nWalther-Rathenau-Straße 14\n64521 Groß-Gerau"
+      }
+    ]
   }
 };

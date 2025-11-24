@@ -1,3 +1,4 @@
+
 import React, { useState, useEffect } from 'react';
 import { Content, Group } from '../types';
 import Section from './Section';
@@ -142,9 +143,10 @@ const GetInvolved: React.FC<GetInvolvedProps> = ({ content }) => {
         <div className="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
           {content.events.map((event, idx) => (
             <div key={idx} className={`flex items-center p-6 hover:bg-gray-50 transition-colors ${idx !== content.events.length - 1 ? 'border-b border-gray-100' : ''}`}>
-              <div className="flex-shrink-0 bg-navy text-white w-16 h-16 rounded-lg flex flex-col items-center justify-center mr-6 shadow-sm">
-                <span className="text-xs font-bold uppercase tracking-wider opacity-80">{event.date.split(' ')[1]}</span>
-                <span className="text-xl font-bold">{event.date.split(' ')[0].replace('.', '')}</span>
+              <div className="flex-shrink-0 bg-navy text-white w-20 h-20 rounded-lg flex flex-col items-center justify-center mr-6 shadow-sm p-1">
+                <span className="text-xs font-bold uppercase tracking-wider opacity-80">{event.month}</span>
+                <span className="text-2xl font-bold leading-none my-1">{event.day}</span>
+                <span className="text-[10px] opacity-80 font-medium">{event.year}</span>
               </div>
               <div>
                 <h4 className="font-bold text-navy text-lg mb-1">{event.name}</h4>
